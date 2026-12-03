@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navidad en BCEM · Ruta Navideña DCB 2026</title>
+<meta name="description" content="Nuestra decoración navideña hecha con pósteres, gráficas, disquetes y tecnologías de secuenciación. Grupo de Biología Computacional y Ecología Microbiana, Universidad de los Andes.">
+<meta name="theme-color" content="#F5F0E6">
+<meta property="og:title" content="Navidad en BCEM">
+<meta property="og:description" content="Entre microorganismos, datos y mucho trabajo en equipo.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --marfil:#F5F0E6; --verde:#345B47; --rojo:#AA3939; --carton:#C7A277;
+  --dorado:#DAB568; --tinta:#303630; --tinta-70:#5a615a; --linea:#d9d0bf;
+  --serif:"Lora",Georgia,"Times New Roman",serif;
+  --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(100% - 40px, 620px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; overflow-x:hidden; overflow-x:clip}
+body{
+  margin:0; background-color:var(--marfil);
+  background-image:url("img/papel.png"); background-size:192px 192px;
+  color:var(--tinta); font-family:var(--sans); font-size:17px; line-height:1.65;
+  overflow-x:hidden; overflow-x:clip;
+}
+img{max-width:100%; height:auto; display:block}
+a{color:var(--verde)}
+.wrap{width:var(--wrap); margin-inline:auto}
+section{position:relative}
+.seccion{overflow-x:clip}
+
+h1,h2,h3{font-family:var(--serif); font-weight:600; line-height:1.15; margin:0}
+h1{font-size:clamp(2.5rem,13vw,4.4rem); letter-spacing:-.02em}
+h2{font-size:clamp(1.55rem,6.4vw,2.3rem); letter-spacing:-.01em}
+h3{font-size:1.18rem; letter-spacing:-.005em}
+p{margin:0 0 1.05em}
+.eyebrow{font-size:.79rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--rojo); margin:0 0 1.1rem}
+.kicker{font-size:.79rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--verde); display:flex; align-items:center; gap:.7rem; margin:0 0 1.4rem}
+.kicker::after{content:""; flex:1; height:1px; background:var(--linea)}
+.lead{font-size:1.1rem}
+.lead::first-letter{float:left; font-family:var(--serif); font-size:3.3rem; line-height:.82; padding:.1em .12em 0 0; color:var(--verde)}
+
+.copo{position:absolute; z-index:0; opacity:.5; pointer-events:none; user-select:none}
+
+/* ---------- portada ---------- */
+.hero{padding:0 0 2.2rem; text-align:center; overflow-x:clip}
+.guirnalda-top{width:min(170%,1200px); max-width:none; margin:-4px auto 1.8rem; position:relative; left:50%; transform:translateX(-50%)}
+.hero h1{margin:.1rem 0 .55rem; color:var(--verde)}
+.hero .sub{font-family:var(--serif); font-style:italic; font-size:1.12rem; color:var(--tinta-70); margin:0 auto 1.9rem; max-width:22ch}
+.arbol-hero{width:min(78%,330px); margin:0 auto; position:relative; z-index:1}
+.hero .copo-a{width:84px; top:24%; left:-14px; transform:rotate(-14deg)}
+.hero .copo-b{width:62px; top:46%; right:-10px; transform:rotate(12deg)}
+
+/* ---------- divisores ---------- */
+.divisor{width:min(150%,900px); margin:2.6rem auto; position:relative; left:50%; transform:translateX(-50%); opacity:.92}
+.divisor.luces{width:min(130%,820px); margin:2.4rem auto 2rem}
+
+/* ---------- secciones ---------- */
+.seccion{padding:2.2rem 0 .6rem}
+.nota{font-family:var(--serif); font-style:italic; color:var(--verde); border-left:2px solid var(--dorado); padding-left:1rem; margin:1.8rem 0 0}
+.adn{float:right; width:82px; margin:0 0 .6rem 1rem; shape-outside:circle()}
+
+/* ---------- flujo ---------- */
+.flujo{list-style:none; padding:0; margin:2rem 0 0}
+.flujo li{display:flex; align-items:center; gap:1.1rem; padding:.6rem 0; position:relative}
+.flujo .ico{flex:0 0 86px; width:86px; height:70px; display:grid; place-items:center}
+.flujo .ico img{max-width:100%; max-height:100%; width:auto; height:auto; object-fit:contain}
+.flujo b{display:block; font-family:var(--serif); font-size:1.05rem; font-weight:600}
+.flujo span{font-size:1rem; color:var(--tinta-70); line-height:1.45}
+.flujo li:not(:last-child)::after{content:""; position:absolute; left:43px; top:calc(100% - 12px); width:1px; height:22px; background:var(--carton)}
+
+/* ---------- adornos ---------- */
+.adornos{padding-top:1.2rem}
+.adorno{padding:1.6rem 0; border-top:1px solid var(--linea); display:grid; grid-template-columns:auto 1fr; column-gap:1.1rem; align-items:start}
+.adorno:first-of-type{border-top:0}
+.adorno .num{font-family:var(--serif); font-size:.92rem; color:var(--carton); letter-spacing:.04em; padding-top:.25rem}
+.adorno h3{color:var(--verde); margin-bottom:.5rem}
+.adorno p{margin:0; font-size:1rem}
+.adorno .fig{grid-column:2; margin:1rem 0 .2rem; display:flex; gap:1rem; align-items:flex-end; flex-wrap:wrap}
+.fig img{max-height:108px; width:auto; max-width:100%}
+.fig .alta{max-height:150px}
+.fig .arbolito{max-height:230px}
+.fig .papel{background:#e9dfc9; border-radius:3px; padding:7px; max-height:96px}
+.fig.ancha{display:block}
+.fig.ancha img{width:100%; max-height:none}
+.fig .mini{max-height:62px; opacity:.95}
+
+.panel{display:none}
+
+/* ---------- sostenibilidad ---------- */
+.sost{background:#efe7d7cc; border-block:1px solid var(--linea); padding:2.6rem 0 2.2rem; margin-top:2.6rem}
+.sost h2{color:var(--verde)}
+.tres{list-style:none; padding:0; margin:1.9rem 0 0; display:grid; gap:1.7rem}
+.tres li{display:grid; grid-template-columns:96px 1fr; gap:1.1rem; align-items:center}
+.tres .ilu{width:96px; display:grid; place-items:center}
+.tres .ilu img{max-height:88px; width:auto}
+.tres b{display:block; font-family:var(--serif); font-size:1.12rem; color:var(--verde); margin-bottom:.2rem}
+.tres span{font-size:1.02rem}
+.cierre-sost{font-family:var(--serif); font-size:1.12rem; line-height:1.5; color:var(--verde); margin:2.1rem 0 0; padding-top:1.4rem; border-top:1px solid var(--linea)}
+
+/* ---------- comunidad ---------- */
+.comunidad{padding:2.4rem 0 1rem; position:relative; overflow-x:clip}
+.comunidad .copo-c{width:70px; top:6px; right:-6px; transform:rotate(18deg); opacity:.4}
+.flecha{width:96px; margin:1.2rem 0 -1rem auto; transform:scaleX(-1) rotate(26deg); opacity:.8}
+.peluches{margin:.4rem 0 0; position:relative; display:flex; justify-content:center}
+.peluches img.foto{width:min(100%,400px)}
+.peluches img.cinta{position:absolute; top:-14px; left:50%; width:116px; transform:translateX(-50%) rotate(-3deg); z-index:2; max-height:none}
+.feliz-bloque{text-align:center; margin:2.8rem 0 0}
+.feliz-bloque img{width:120px; margin:0 auto .4rem}
+.feliz{font-family:var(--serif); font-size:clamp(1.5rem,6.6vw,2.1rem); color:var(--rojo); margin:0; line-height:1.25}
+.pie{text-align:center; font-size:1rem; color:var(--tinta-70); padding:2.2rem 0 3rem; margin-top:1.8rem; border-top:1px solid var(--linea)}
+.pie a{color:var(--verde); text-underline-offset:3px}
+
+/* ---------- escritorio ---------- */
+@media (min-width:860px){
+  body{font-size:18px}
+  :root{--wrap:min(100% - 80px, 1080px)}
+  .hero{padding-bottom:3rem}
+  .guirnalda-top{width:min(110%,1500px); margin-bottom:2.6rem}
+  .hero-grid{display:grid; grid-template-columns:minmax(280px,1fr) auto minmax(190px,.75fr); align-items:center; gap:2.4rem; text-align:left}
+  .hero-grid .txt-l{text-align:right}
+  .arbol-hero{width:min(100%,400px)}
+  .hero .sub{margin:0; max-width:17ch; font-size:1.22rem}
+  .col{max-width:680px; margin-inline:auto}
+  .adn{width:104px; margin-left:1.6rem}
+  .divisor{margin:1.8rem auto 1.4rem; width:min(100%,820px)}
+  .flujo{display:grid; grid-template-columns:repeat(5,1fr); gap:1.2rem; margin-top:2.6rem}
+  .flujo li{display:grid; grid-template-rows:90px 1fr; justify-items:center; text-align:center; gap:.6rem; padding:0}
+  .flujo .ico{flex:none; width:100%; height:90px}
+  .flujo b{font-size:1rem; line-height:1.25; margin-bottom:.2rem}
+  .flujo span{font-size:.95rem}
+  .flujo li:not(:last-child)::after{left:auto; right:-.7rem; top:45px; width:1.4rem; height:1px}
+  .adornos-grid{display:grid; grid-template-columns:minmax(0,370px) minmax(0,1fr); gap:3.4rem; align-items:start}
+  .panel{display:block; align-self:stretch}
+  .panel .inner{position:sticky; top:2.5rem}
+  .panel .marco{position:relative}
+  .panel img.arbol{width:100%}
+  .panel .punto{
+    position:absolute; width:16px; height:16px; margin:-8px 0 0 -8px; border-radius:50%;
+    border:2px solid var(--rojo); background:var(--marfil); box-shadow:0 0 0 2px var(--marfil);
+    transition:transform .35s ease, background .35s ease;
+  }
+  .panel .punto.on{background:var(--rojo); transform:scale(1.5)}
+  .panel .pie-panel{font-size:.8rem; color:var(--tinta-70); text-align:center; margin-top:1rem; font-style:italic; font-family:var(--serif)}
+  .adorno{grid-template-columns:auto minmax(0,1fr) auto; column-gap:1.5rem; align-items:start}
+  .adorno .fig{grid-column:3; grid-row:1/span 3; margin:0; justify-content:flex-end; flex-direction:column; align-items:flex-end}
+  .fig img{max-height:96px}
+  .fig .alta{max-height:118px}
+  .fig .arbolito{max-height:190px}
+  .adorno.ancho .fig{grid-column:2; grid-row:auto; margin-top:1rem; flex-direction:row}
+  .sost .col{max-width:900px}
+  .tres{grid-template-columns:repeat(3,1fr); gap:2.4rem}
+  .tres li{grid-template-columns:1fr; justify-items:center; text-align:center; gap:.9rem; align-content:start}
+  .tres .ilu{width:auto; height:118px; align-items:end}
+  .tres .ilu img{max-height:118px}
+  .cierre-sost{font-size:1.3rem; max-width:44ch}
+  .comunidad .col{max-width:1000px}
+  .comunidad-grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,420px); gap:3.5rem; align-items:center}
+  .flecha{margin:0 0 -.8rem auto; width:110px; transform:scaleX(-1) rotate(18deg)}
+  .peluches img.foto{width:100%}
+  .feliz-bloque{text-align:center; margin-top:2.6rem}
+  .feliz-bloque img{margin:0 auto .4rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none !important; animation:none !important}}
+</style>
+</head>
+<body>
+
+<!-- ============ PORTADA ============ -->
+<header class="hero">
+  <img class="guirnalda-top" src="img/guirnalda-copos-sm.webp"
+       srcset="img/guirnalda-copos-sm.webp 680w, img/guirnalda-copos.webp 1200w"
+       sizes="(max-width:860px) 170vw, 110vw"
+       width="1200" height="397" fetchpriority="high"
+       alt="Guirnalda de papel hecha con pósteres científicos, con luces navideñas y copos de nieve colgando">
+
+  <div class="wrap hero-grid">
+    <div class="txt-l">
+      <p class="eyebrow">Ruta Navideña DCB 2026</p>
+      <h1>Navidad<br>en BCEM</h1>
+    </div>
+    <div class="arbol-hero">
+      <img src="img/arbol-sm.webp"
+           srcset="img/arbol-sm.webp 440w, img/arbol.webp 760w"
+           sizes="(max-width:860px) 78vw, 400px"
+           width="760" height="1447" fetchpriority="high"
+           alt="Árbol de Navidad construido con cartón, decorado con disquetes, peluches de microorganismos, celdas de secuenciación, estrellas rojas y luces">
+    </div>
+    <p class="sub">Entre microorganismos, datos y mucho trabajo en equipo.</p>
+  </div>
+
+  <img class="copo copo-a" src="img/copo3.webp" width="260" height="271" alt="" aria-hidden="true" loading="lazy">
+  <img class="copo copo-b" src="img/copo5.webp" width="260" height="251" alt="" aria-hidden="true" loading="lazy">
+</header>
+
+<!-- ============ PARTE 1 ============ -->
+<section class="seccion">
+  <div class="wrap col">
+    <p class="kicker">Nuestra historia</p>
+    <img class="adn" src="img/ilu-adn-fago.webp" width="268" height="311" loading="lazy"
+         alt="Ilustraciones de una doble hélice de ADN, un bacteriófago y una bacteria">
+    <p class="lead">Este año quisimos decorar nuestro espacio con algo que nos representara como grupo de investigación. Para ello aprovechamos materiales que han hecho parte de nuestro trabajo, desde pósteres y gráficas de nuestros artículos hasta tecnologías de secuenciación y antiguos dispositivos de almacenamiento de información.</p>
+
+    <h2>Los datos son el corazón de nuestra investigación</h2>
+    <p style="margin-top:.9rem">Nuestro árbol de Navidad cuenta un poco de lo que hacemos en BCEM: estudiamos la diversidad biológica, usamos tecnologías que nos permiten acceder a su información genética y, a través de herramientas computacionales, analizamos estos datos para responder nuestras preguntas de investigación.</p>
+
+    <ul class="flujo">
+      <li>
+        <span class="ico"><img src="img/ilu-microbios.webp" width="534" height="247" loading="lazy" alt="Peluches de microorganismos"></span>
+        <span><b>Microorganismos</b><span>La diversidad que estudiamos</span></span>
+      </li>
+      <li>
+        <span class="ico"><img src="img/ilu-secuenciacion.webp" width="554" height="275" loading="lazy" alt="Celda de secuenciación de Illumina y chip de Oxford Nanopore"></span>
+        <span><b>Secuenciación</b><span>Acceso a su información genética</span></span>
+      </li>
+      <li>
+        <span class="ico"><img src="img/ilu-disquetes.webp" width="534" height="231" loading="lazy" alt="Un disquete y una cinta VHS"></span>
+        <span><b>Datos</b><span>Información para guardar y analizar</span></span>
+      </li>
+      <li>
+        <span class="ico"><img src="img/ilu-computador.webp" width="350" height="312" loading="lazy" alt="Computador con código, árboles filogenéticos y gráficas"></span>
+        <span><b>Análisis computacional</b><span>Nuestras gráficas y resultados</span></span>
+      </li>
+      <li>
+        <span class="ico"><img src="img/ilu-articulos.webp" width="388" height="347" loading="lazy" alt="Artículos científicos con gráficas y resultados"></span>
+        <span><b>Conocimiento</b><span>Lo que compartimos con otros</span></span>
+      </li>
+    </ul>
+
+    <p class="nota">Los resultados de este trabajo, que normalmente compartimos en artículos y pósteres científicos, hoy decoran nuestro espacio en forma de guirnaldas y copos de nieve.</p>
+  </div>
+</section>
+
+<img class="divisor" src="img/guirnalda-sm.webp"
+     srcset="img/guirnalda-sm.webp 680w, img/guirnalda.webp 1200w"
+     sizes="(max-width:860px) 150vw, 820px"
+     width="1200" height="268" loading="lazy"
+     alt="Guirnalda de papel hecha con pósteres científicos y luces navideñas">
+
+<!-- ============ PARTE 2 ============ -->
+<section class="seccion adornos">
+  <div class="wrap">
+    <p class="kicker">La historia detrás de cada adorno</p>
+
+    <div class="adornos-grid">
+      <aside class="panel" aria-hidden="true">
+       <div class="inner">
+        <div class="marco">
+          <img class="arbol" src="img/arbol.webp" width="760" height="1447" loading="lazy" alt="">
+          <span class="punto" data-x="48.8" data-y="52"></span>
+          <span class="punto" data-x="51.9" data-y="37.8"></span>
+          <span class="punto" data-x="38.8" data-y="63.8"></span>
+          <span class="punto" data-x="41.8" data-y="18.9"></span>
+          <span class="punto" data-x="73.5" data-y="43.9"></span>
+          <span class="punto" data-x="58.9" data-y="74.2"></span>
+        </div>
+        <p class="pie-panel">Todo lo que ves aquí ya estaba en el laboratorio.</p>
+       </div>
+      </aside>
+
+      <div class="lista">
+
+        <article class="adorno ancho">
+          <p class="num">01</p>
+          <div>
+            <h3>Guirnaldas de conocimiento</h3>
+            <p>Elaboradas con pósteres de nuestras propias investigaciones que ya no tenían otro uso. Una forma diferente de seguir compartiendo nuestro trabajo.</p>
+          </div>
+          <div class="fig ancha">
+            <img src="img/guirnalda-sm.webp" width="680" height="152" loading="lazy" alt="Cadena de papel hecha con pósteres científicos recortados">
+          </div>
+        </article>
+
+        <article class="adorno">
+          <p class="num">02</p>
+          <div>
+            <h3>Copos de nieve científicos</h3>
+            <p>Hechos a partir de gráficas impresas de nuestros artículos. Algunos tienen formas de ADN y bacteriófagos, relacionados con nuestras líneas de investigación.</p>
+          </div>
+          <div class="fig">
+            <img class="papel" src="img/copo4.webp" width="260" height="246" loading="lazy" alt="Copo de nieve recortado con forma de bacteriófago">
+            <img class="papel" src="img/copo2.webp" width="260" height="270" loading="lazy" alt="Copo de nieve recortado con forma de doble hélice de ADN">
+          </div>
+        </article>
+
+        <article class="adorno" data-punto="0">
+          <p class="num">03</p>
+          <div>
+            <h3>Nuestro árbol de los datos</h3>
+            <p>Construido con una caja de cartón que iba a ser descartada. Sus adornos representan diferentes etapas de nuestro trabajo como grupo de investigación.</p>
+          </div>
+          <div class="fig">
+            <img class="arbolito" src="img/arbol-sm.webp" width="440" height="838" loading="lazy" alt="Árbol de Navidad de cartón armado por el grupo">
+          </div>
+        </article>
+
+        <article class="adorno" data-punto="1">
+          <p class="num">04</p>
+          <div>
+            <h3>Los microorganismos</h3>
+            <p>Nuestros pequeños protagonistas. Los peluches representan parte de la diversidad microbiana y viral que estudiamos en BCEM.</p>
+          </div>
+          <div class="fig">
+            <img src="img/ilu-microbios.webp" width="534" height="247" loading="lazy" alt="Peluches de una bacteria, un virus y otro microorganismo">
+          </div>
+        </article>
+
+        <article class="adorno" data-punto="2">
+          <p class="num">05</p>
+          <div>
+            <h3>Tecnologías de secuenciación</h3>
+            <p>Celdas y chips de Illumina, Oxford Nanopore y 454 que representan cómo obtenemos información genética. Son materiales que usamos en clases, así que los exhibimos sin modificarlos para que puedan seguir cumpliendo su función.</p>
+          </div>
+          <div class="fig">
+            <img src="img/ilu-secuenciacion.webp" width="554" height="275" loading="lazy" alt="Celda de secuenciación de Illumina y chip de Oxford Nanopore">
+          </div>
+        </article>
+
+        <article class="adorno" data-punto="3">
+          <p class="num">06</p>
+          <div>
+            <h3>Disquetes y VHS</h3>
+            <p>Un pequeño recorrido por la historia del almacenamiento de información, en representación de los datos con los que trabajamos. Los recuperamos de nuestro archivo y los fijamos con cinta enmascarar para no dañarlos.</p>
+          </div>
+          <div class="fig">
+            <img src="img/ilu-disquetes.webp" width="534" height="231" loading="lazy" alt="Un disquete y una cinta VHS">
+          </div>
+        </article>
+
+        <article class="adorno" data-punto="4">
+          <p class="num">07</p>
+          <div>
+            <h3>Estrellas de muestreo</h3>
+            <p>Elaboradas con pitillos sobrantes de nuestras actividades de muestreo, que de otra manera no habrían sido utilizados.</p>
+          </div>
+          <div class="fig">
+            <img src="img/ilu-estrellas.webp" width="371" height="244" loading="lazy" alt="Dos estrellas navideñas tejidas con pitillos rojos y blancos">
+          </div>
+        </article>
+
+        <article class="adorno" data-punto="5">
+          <p class="num">08</p>
+          <div>
+            <h3>Luces prestadas</h3>
+            <p>Cortesía de la mamá de Andrés. Nos aseguramos de que puedan volver a su casa en perfecto estado (¡para que nos las vuelva a prestar!).</p>
+          </div>
+          <div class="fig">
+            <img src="img/ilu-luces.webp" width="513" height="156" loading="lazy" alt="Tira de luces navideñas encendidas">
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOSTENIBILIDAD ============ -->
+<section class="sost">
+  <div class="wrap col">
+    <p class="kicker">Sostenibilidad</p>
+    <h2>Una segunda vida para nuestros materiales</h2>
+
+    <ul class="tres">
+      <li>
+        <span class="ilu"><img src="img/ilu-recuperamos.webp" width="332" height="308" loading="lazy" alt="Caja de cartón con pósteres enrollados y pitillos, con el símbolo de reciclaje"></span>
+        <span><b>Recuperamos</b><span>Cartón descartado, pósteres científicos, gráficas impresas y pitillos sobrantes.</span></span>
+      </li>
+      <li>
+        <span class="ilu"><img src="img/ilu-preservamos.webp" width="354" height="281" loading="lazy" alt="Disquete, cinta VHS y rollo de cinta enmascarar"></span>
+        <span><b>Preservamos</b><span>Disquetes y VHS fijados con cinta removible, y materiales didácticos exhibidos sin adhesivos ni modificaciones.</span></span>
+      </li>
+      <li>
+        <span class="ilu"><img src="img/ilu-compartimos.webp" width="460" height="251" loading="lazy" alt="Dos manos pasándose una tira de luces navideñas"></span>
+        <span><b>Compartimos</b><span>Luces navideñas prestadas y objetos que ya forman parte de nuestro espacio.</span></span>
+      </li>
+    </ul>
+
+    <p class="cierre-sost">Aprovechamos lo que teníamos, recuperamos lo que ya no tenía uso y cuidamos lo que podremos seguir utilizando.</p>
+  </div>
+</section>
+
+<img class="divisor luces" src="img/ilu-guia-luces-sm.webp"
+     srcset="img/ilu-guia-luces-sm.webp 760w, img/ilu-guia-luces.webp 1426w"
+     sizes="(max-width:860px) 130vw, 820px"
+     width="1426" height="95" loading="lazy"
+     alt="Tira larga de luces navideñas">
+
+<!-- ============ COMUNIDAD ============ -->
+<section class="comunidad">
+  <div class="wrap col">
+    <p class="kicker">Nuestra comunidad</p>
+    <h2>Pero no todo son datos...</h2>
+    <div class="comunidad-grid">
+      <div>
+        <div class="txt" style="margin-top:1rem">
+          <p>BCEM también es un espacio en el que compartimos gran parte de nuestro día a día.</p>
+          <p>Nuestra familia de peluches, que nos acompaña durante todo el año, representa el cariño, el compañerismo y el apoyo que encontramos en nuestro grupo. Son nuestros animalitos de apoyo emocional y, por supuesto, también tenían que ser parte de nuestra Navidad.</p>
+          <p>Esta Navidad quisimos celebrar tanto la ciencia que hacemos como el equipo que hemos construido, aprovechando lo que ya teníamos y disfrutando de hacer algo juntos.</p>
+        </div>
+      </div>
+      <div>
+        <img class="flecha" src="img/ilu-flecha.webp" width="262" height="122" loading="lazy" alt="" aria-hidden="true">
+        <figure class="peluches">
+          <img class="cinta" src="img/ilu-cinta.webp" width="257" height="88" loading="lazy" alt="" aria-hidden="true">
+          <img class="foto" src="img/ilu-peluches.webp" width="465" height="329" loading="lazy" alt="Familia de peluches del grupo: una rana, un alce, una gallina, un perezoso y un ajolote">
+        </figure>
+      </div>
+    </div>
+
+    <div class="feliz-bloque">
+      <img src="img/ilu-destellos.webp" width="284" height="130" loading="lazy" alt="" aria-hidden="true">
+      <p class="feliz">¡Feliz Navidad<br>de parte de BCEM!</p>
+    </div>
+  </div>
+  <img class="copo copo-c" src="img/copo4.webp" width="260" height="246" alt="" aria-hidden="true" loading="lazy">
+</section>
+
+<footer class="pie">
+  <div class="wrap">
+    Grupo de Biología Computacional y Ecología Microbiana · Universidad de los Andes<br>
+    <a href="https://bcem-uniandes.github.io/" target="_blank" rel="noopener">bcem-uniandes.github.io</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var puntos = document.querySelectorAll('.panel .punto');
+  if(!puntos.length) return;
+  puntos.forEach(function(p){ p.style.left = p.dataset.x + '%'; p.style.top = p.dataset.y + '%'; });
+  if(!('IntersectionObserver' in window)) return;
+  var obs = new IntersectionObserver(function(entradas){
+    entradas.forEach(function(e){
+      var i = e.target.getAttribute('data-punto');
+      if(puntos[i]) puntos[i].classList.toggle('on', e.isIntersecting);
+    });
+  }, {rootMargin:'-45% 0px -45% 0px'});
+  document.querySelectorAll('[data-punto]').forEach(function(el){ obs.observe(el); });
+})();
+</script>
+</body>
+</html>
